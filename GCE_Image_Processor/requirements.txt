@@ -1,0 +1,8 @@
+# Google Cloud
+google-cloud-storage==2.14.0
+opencv-python-headless==4.8.0.78
+ultralytics==8.1.38
+pandas==2.1.1
+openpyxl==3.1.2  
+
+
